@@ -1,0 +1,45 @@
+Source: https://github.com/google-gemini/deprecated-generative-ai-python/blob/main/README.md
+
+deprecated-generative-ai-python/README.md at main · google-gemini/deprecated-generative-ai-python · GitHub
+Skip to content
+Navigation Menu
+Toggle navigation
+Sign in
+Appearance settings
+Search or jump to...
+Search code, repositories, users, issues, pull requests...
+Search
+Clear
+Search syntax tips
+Provide feedback
+We read every piece of feedback, and take your input very seriously.
+Include my email address so I can be contacted
+Cancel
+Submit feedback
+Saved searches
+Use saved searches to filter your results more quickly
+Name
+Query
+To see all available qualifiers, see our documentation.
+Cancel
+Create saved search
+Sign in
+Sign up
+Appearance settings
+Resetting focus
+You signed in with another tab or window. Reload to refresh your session.
+You signed out in another tab or window. Reload to refresh your session.
+You switched accounts on another tab or window. Reload to refresh your session.
+Dismiss alert
+This repository was archived by the owner on Dec 16, 2025. It is now read-only.
+google-gemini
+/
+deprecated-generative-ai-python
+Public archive
+Notifications
+You must be signed in to change notification settings
+Fork
+492
+Star
+2.3k
+You can’t perform that action at this time.

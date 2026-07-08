@@ -1,0 +1,531 @@
+{
+    "pricing_date": "March 2026",
+    "tiers": {
+        "free": {
+            "description": "For developers and small projects getting started.",
+            "benefits": [
+                "Limited access to certain models",
+                "Free input & output tokens",
+                "Google AI Studio access",
+                "Content used to improve products"
+            ]
+        },
+        "paid": {
+            "description": "For production applications requiring higher volumes.",
+            "benefits": [
+                "Higher rate limits",
+                "Access to Context caching",
+                "Batch API (50% cost reduction)",
+                "Access to most advanced models",
+                "Content NOT used to improve products"
+            ]
+        },
+        "enterprise": {
+            "description": "For large-scale deployments via Vertex AI.",
+            "benefits": [
+                "Dedicated support",
+                "Advanced security & compliance",
+                "Provisioned throughput",
+                "Volume-based discounts",
+                "ML ops and model garden"
+            ]
+        }
+    },
+    "models": {
+        "gemini-3.1-pro-preview": {
+            "model_ids": [
+                "gemini-3.1-pro-preview",
+                "gemini-3.1-pro-preview-customtools"
+            ],
+            "standard": {
+                "input": {
+                    "under_200k": 2.0,
+                    "over_200k": 4.0
+                },
+                "output": {
+                    "under_200k": 12.0,
+                    "over_200k": 18.0
+                },
+                "context_caching": {
+                    "under_200k": 0.2,
+                    "over_200k": 0.4,
+                    "storage_per_1M_hour": 4.5
+                }
+            },
+            "batch": {
+                "input": {
+                    "under_200k": 1.0,
+                    "over_200k": 2.0
+                },
+                "output": {
+                    "under_200k": 6.0,
+                    "over_200k": 9.0
+                },
+                "context_caching": {
+                    "under_200k": 0.2,
+                    "over_200k": 0.4,
+                    "storage_per_1M_hour": 4.5
+                }
+            }
+        },
+        "gemini-3.1-flash-lite-preview": {
+            "model_ids": [
+                "gemini-3.1-flash-lite-preview"
+            ],
+            "standard": {
+                "input": {
+                    "text_image_video": 0.25,
+                    "audio": 0.5
+                },
+                "output": 1.5,
+                "context_caching": {
+                    "text_image_video": 0.025,
+                    "audio": 0.05,
+                    "storage_per_1M_hour": 1.0
+                }
+            },
+            "batch": {
+                "input": {
+                    "text_image_video": 0.125,
+                    "audio": 0.25
+                },
+                "output": 0.75,
+                "context_caching": {
+                    "text_image_video": 0.0125,
+                    "audio": 0.025,
+                    "storage_per_1M_hour": 0.5
+                }
+            }
+        },
+        "gemini-3.1-flash-image-preview": {
+            "model_ids": [
+                "gemini-3.1-flash-image-preview"
+            ],
+            "standard": {
+                "input": {
+                    "text_image": 0.5
+                },
+                "output": {
+                    "text": 3.0,
+                    "image_per_1M": 60.0,
+                    "per_1k_image": 0.067,
+                    "per_4k_image": 0.151
+                }
+            },
+            "batch": {
+                "input": {
+                    "text_image": 0.25
+                },
+                "output": {
+                    "text": 1.5,
+                    "image_per_1M": 30.0,
+                    "per_1k_image": 0.034,
+                    "per_4k_image": 0.076
+                }
+            }
+        },
+        "gemini-3-pro-preview": {
+            "model_ids": [
+                "gemini-3-pro-preview"
+            ],
+            "notes": "Deprecated, shuts down March 9, 2026. Same pricing structure as 3.1 Pro Preview.",
+            "standard": {
+                "input": {
+                    "under_200k": 2.0,
+                    "over_200k": 4.0
+                },
+                "output": {
+                    "under_200k": 12.0,
+                    "over_200k": 18.0
+                },
+                "context_caching": {
+                    "under_200k": 0.2,
+                    "over_200k": 0.4,
+                    "storage_per_1M_hour": 4.5
+                }
+            },
+            "batch": {
+                "input": {
+                    "under_200k": 1.0,
+                    "over_200k": 2.0
+                },
+                "output": {
+                    "under_200k": 6.0,
+                    "over_200k": 9.0
+                },
+                "context_caching": {
+                    "under_200k": 0.2,
+                    "over_200k": 0.4,
+                    "storage_per_1M_hour": 4.5
+                }
+            }
+        },
+        "gemini-3-flash-preview": {
+            "model_ids": [
+                "gemini-3-flash-preview"
+            ],
+            "standard": {
+                "input": {
+                    "text_image_video": 0.5,
+                    "audio": 1.0
+                },
+                "output": 3.0,
+                "context_caching": {
+                    "text_image_video": 0.05,
+                    "audio": 0.1,
+                    "storage_per_1M_hour": 1.0
+                }
+            },
+            "batch": {
+                "input": {
+                    "text_image_video": 0.25,
+                    "audio": 0.5
+                },
+                "output": 1.5,
+                "context_caching": {
+                    "text_image_video": 0.05,
+                    "audio": 0.1,
+                    "storage_per_1M_hour": 1.0
+                }
+            }
+        },
+        "gemini-3-pro-image_preview": {
+            "model_ids": [
+                "gemini-3-pro-image-preview"
+            ],
+            "standard": {
+                "input": {
+                    "text_image": 2.0
+                },
+                "output": {
+                    "text": 12.0,
+                    "image_per_1M": 120.0,
+                    "per_1k_image": 0.134,
+                    "per_4k_image": 0.24
+                }
+            },
+            "batch": {
+                "input": {
+                    "text": 1.0,
+                    "image_flat": 0.0006
+                },
+                "output": {
+                    "text": 6.0,
+                    "per_1k_image": 0.067,
+                    "per_4k_image": 0.12
+                }
+            }
+        },
+        "gemini-2.5-pro": {
+            "model_ids": [
+                "gemini-2.5-pro"
+            ],
+            "standard": {
+                "input": {
+                    "under_200k": 1.25,
+                    "over_200k": 2.5
+                },
+                "output": {
+                    "under_200k": 10.0,
+                    "over_200k": 15.0
+                },
+                "context_caching": {
+                    "under_200k": 0.125,
+                    "over_200k": 0.25,
+                    "storage_per_1M_hour": 4.5
+                }
+            },
+            "batch": {
+                "input": {
+                    "under_200k": 0.625,
+                    "over_200k": 1.25
+                },
+                "output": {
+                    "under_200k": 5.0,
+                    "over_200k": 7.5
+                },
+                "context_caching": {
+                    "under_200k": 0.125,
+                    "over_200k": 0.25,
+                    "storage_per_1M_hour": 4.5
+                }
+            }
+        },
+        "gemini-2.5-flash": {
+            "model_ids": [
+                "gemini-2.5-flash"
+            ],
+            "standard": {
+                "input": {
+                    "text_image_video": 0.3,
+                    "audio": 1.0
+                },
+                "output": 2.5,
+                "context_caching": {
+                    "text_image_video": 0.03,
+                    "audio": 0.1,
+                    "storage_per_1M_hour": 1.0
+                }
+            },
+            "batch": {
+                "input": {
+                    "text_image_video": 0.15,
+                    "audio": 0.5
+                },
+                "output": 1.25,
+                "context_caching": {
+                    "text_image_video": 0.03,
+                    "audio": 0.1,
+                    "storage_per_1M_hour": 1.0
+                }
+            }
+        },
+        "gemini-2.5-flash-lite": {
+            "model_ids": [
+                "gemini-2.5-flash-lite",
+                "gemini-2.5-flash-lite-preview-09-2025"
+            ],
+            "standard": {
+                "input": {
+                    "text_image_video": 0.1,
+                    "audio": 0.3
+                },
+                "output": 0.4,
+                "context_caching": {
+                    "text_image_video": 0.01,
+                    "audio": 0.03,
+                    "storage_per_1M_hour": 1.0
+                }
+            },
+            "batch": {
+                "input": {
+                    "text_image_video": 0.05,
+                    "audio": 0.15
+                },
+                "output": 0.2,
+                "context_caching": {
+                    "text_image_video": 0.01,
+                    "audio": 0.03,
+                    "storage_per_1M_hour": 1.0
+                }
+            }
+        },
+        "gemini-2.5-flash-native-audio": {
+            "model_ids": [
+                "gemini-2.5-flash-native-audio-preview-12-2025"
+            ],
+            "standard": {
+                "input": {
+                    "text": 0.5,
+                    "audio_video": 3.0
+                },
+                "output": {
+                    "text": 2.0,
+                    "audio": 12.0
+                }
+            }
+        },
+        "gemini-2.5-flash-image": {
+            "model_ids": [
+                "gemini-2.5-flash-image"
+            ],
+            "standard": {
+                "input": {
+                    "text_image": 0.3
+                },
+                "output": {
+                    "image_per_1M": 30.0,
+                    "per_1k_image": 0.039
+                }
+            },
+            "batch": {
+                "input": {
+                    "text_image": 0.15
+                },
+                "output": {
+                    "image_per_1M": 15.0,
+                    "per_1k_image": 0.0195
+                }
+            }
+        },
+        "gemini-2.5-preview-tts": {
+            "model_ids": [
+                "gemini-2.5-flash-preview-tts",
+                "gemini-2.5-pro-preview-tts"
+            ],
+            "flash_standard": {
+                "input_text": 0.5,
+                "output_audio": 10.0
+            },
+            "flash_batch": {
+                "input_text": 0.25,
+                "output_audio": 5.0
+            },
+            "pro_standard": {
+                "input_text": 1.0,
+                "output_audio": 20.0
+            },
+            "pro_batch": {
+                "input_text": 0.5,
+                "output_audio": 10.0
+            }
+        },
+        "gemini-2.0-flash": {
+            "model_ids": [
+                "gemini-2.0-flash"
+            ],
+            "standard": {
+                "input": {
+                    "text_image_video": 0.1,
+                    "audio": 0.7
+                },
+                "output": 0.4,
+                "context_caching": {
+                    "text_image_video": 0.025,
+                    "audio": 0.175,
+                    "storage_per_1M_hour": 1.0
+                },
+                "image_generation": {
+                    "per_1k_image": 0.039
+                }
+            },
+            "batch": {
+                "input": {
+                    "text_image_video": 0.05,
+                    "audio": 0.35
+                },
+                "output": 0.2,
+                "context_caching": {
+                    "text_image_video": 0.025,
+                    "audio": 0.175,
+                    "storage_per_1M_hour": 1.0
+                },
+                "image_generation": {
+                    "per_1k_image": 0.0195
+                }
+            }
+        },
+        "gemini-2.0-flash-lite": {
+            "model_ids": [
+                "gemini-2.0-flash-lite"
+            ],
+            "standard": {
+                "input": 0.075,
+                "output": 0.3
+            },
+            "batch": {
+                "input": 0.0375,
+                "output": 0.15
+            }
+        },
+        "imagen-4": {
+            "model_ids": [
+                "imagen-4.0-fast-generate-001",
+                "imagen-4.0-generate-001",
+                "imagen-4.0-ultra-generate-001"
+            ],
+            "per_image": {
+                "fast": 0.02,
+                "standard": 0.04,
+                "ultra": 0.06
+            }
+        },
+        "veo-video": {
+            "model_ids": [
+                "veo-3.1-generate-preview",
+                "veo-3.0-generate-001",
+                "veo-2.0-generate-001"
+            ],
+            "per_second": {
+                "veo_3_1": {
+                    "fast_720_1080p": 0.15,
+                    "fast_4k": 0.35,
+                    "standard_720_1080p": 0.4,
+                    "standard_4k": 0.6
+                },
+                "veo_3": {
+                    "fast": 0.15,
+                    "standard": 0.4
+                },
+                "veo_2": {
+                    "standard": 0.35
+                }
+            }
+        },
+        "gemini-embedding": {
+            "model_ids": [
+                "gemini-embedding-001"
+            ],
+            "standard": {
+                "input": 0.15
+            },
+            "batch": {
+                "input": 0.075
+            }
+        },
+        "gemini-robotics-er-1.5": {
+            "model_ids": [
+                "gemini-robotics-er-1.5-preview"
+            ],
+            "standard": {
+                "input": {
+                    "text_image_video": 0.3,
+                    "audio": 1.0
+                },
+                "output": 2.5
+            }
+        },
+        "gemini-2.5-computer-use": {
+            "model_ids": [
+                "gemini-2.5-computer-use-preview-10-2025"
+            ],
+            "standard": {
+                "input": {
+                    "under_200k": 1.25,
+                    "over_200k": 2.5
+                },
+                "output": {
+                    "under_200k": 10.0,
+                    "over_200k": 15.0
+                }
+            }
+        },
+        "gemma-3": {
+            "model_ids": [
+                "gemma-3",
+                "gemma-3n"
+            ],
+            "pricing": "Free of charge on Free Tier. Not available on Paid Tier."
+        }
+    },
+    "tools": {
+        "google_search": {
+            "gemini_2_5": {
+                "free_quota": "1,500 RPD",
+                "paid_rate": "$35 / 1,000 grounded prompts"
+            },
+            "gemini_3": {
+                "free_quota": "5,000 prompts per month",
+                "paid_rate": "$14 / 1,000 queries"
+            }
+        },
+        "google_maps": {
+            "flash": {
+                "free_quota": "1,500 RPD",
+                "paid_rate": "$25 / 1,000 grounded prompts"
+            },
+            "pro": {
+                "free_quota": "10,000 RPD",
+                "paid_rate": "$25 / 1,000 grounded prompts"
+            }
+        },
+        "code_execution": "Free to execute. Billed as standard Input/Output tokens for the selected model.",
+        "url_context": "Charged as standard input tokens per model pricing.",
+        "file_search": "Charged for embeddings at $0.15 / 1M tokens. Retrieved text charged as regular input tokens."
+    },
+    "agents": {
+        "gemini_deep_research_agent": {
+            "pricing": "Inference charged at standard Gemini 3 Pro list rates. Tool usage fees apply per existing structure."
+        }
+    }
+}
